@@ -5,7 +5,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from app.services.dataset_adapters import convert_online_retail_dataframe
+from app.imports.dataset_adapters import convert_online_retail_dataframe
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]

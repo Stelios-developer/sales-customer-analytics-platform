@@ -1,5 +1,5 @@
 from app.db.database import SessionLocal
-from app.services.csv_import_service import import_sales_csv
+from app.imports.service import import_sales_csv
 from fastapi import UploadFile
 import io
 import os

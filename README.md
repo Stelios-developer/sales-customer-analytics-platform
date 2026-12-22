@@ -83,9 +83,9 @@
 <summary><strong>Architecture & Data Flow</strong></summary>
 <br>
 
-![Architecture](assets/github/architecture.svg)
+![Architecture](docs/diagrams/architecture.svg)
 
-![Data Flow](assets/github/data-flow.svg)
+![Data Flow](docs/diagrams/data-flow.svg)
 
 </details>
 
@@ -266,19 +266,18 @@ http://localhost:8000/docs
 ```text
 sales-customer-analytics-platform/
 ├── .github/workflows/ci.yml
-├── assets/github/
-│   ├── architecture.svg
-│   └── data-flow.svg
 ├── backend/
 │   ├── app/
-│   │   ├── api/routes/
+│   │   ├── analytics/
+│   │   ├── customers/
+│   │   ├── products/
+│   │   ├── orders/
+│   │   ├── imports/
+│   │   ├── ml/
+│   │   ├── health/
 │   │   ├── core/
 │   │   ├── db/
-│   │   ├── models/
-│   │   ├── schemas/
-│   │   ├── services/
-│   │   │   └── ml/
-│   │   └── utils/
+│   │   └── shared/
 │   ├── alembic/
 │   ├── sample_data/
 │   ├── scripts/
@@ -289,23 +288,29 @@ sales-customer-analytics-platform/
 │   ├── raw/
 │   └── processed/
 ├── docs/
-│   ├── banner.svg
+│   ├── diagrams/
+│   ├── screenshots/
 │   ├── architecture.md
 │   ├── api_contract.md
 │   ├── data_dictionary.md
-│   └── screenshots.md
+│   ├── project_report.md
+│   └── VERIFICATION_CHECKLIST.md
 ├── frontend/
 │   └── src/
-│       ├── api/
-│       ├── components/
-│       ├── pages/
-│       ├── types/
-│       └── utils/
+│       ├── app/
+│       ├── dashboard/
+│       ├── sales/
+│       ├── orders/
+│       ├── customers/
+│       ├── products/
+│       ├── segmentation/
+│       ├── forecasting/
+│       ├── imports/
+│       └── shared/
 ├── notebooks/
 ├── sql/
 ├── docker-compose.yml
 ├── Makefile
-├── project_report.md
 └── README.md
 ```
 
