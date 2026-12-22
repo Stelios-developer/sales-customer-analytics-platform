@@ -16,7 +16,7 @@ from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker, Session
 from sqlalchemy.pool import StaticPool
 
-from app.api.deps import get_database_session
+from app.shared.deps import get_database_session
 from app.db.database import Base
 from app.main import app
 

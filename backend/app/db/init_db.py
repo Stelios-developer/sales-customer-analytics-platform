@@ -1,5 +1,5 @@
 from app.db.database import Base, engine
-from app.models import customer, product, order, order_item, payment, data_import_log, ml_model_run
+from app.db import models
 
 
 def init_db() -> None:

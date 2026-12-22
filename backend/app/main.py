@@ -3,7 +3,13 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from app.core.config import settings
 from app.core.logging import logger
-from app.api.routes import health, imports, orders, customers, products, analytics, ml
+from app.analytics import routes as analytics
+from app.customers import routes as customers
+from app.health import routes as health
+from app.imports import routes as imports
+from app.ml import routes as ml
+from app.orders import routes as orders
+from app.products import routes as products
 
 
 @asynccontextmanager

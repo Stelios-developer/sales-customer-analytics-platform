@@ -41,15 +41,20 @@ The Sales & Customer Analytics Intelligence Platform is a modular, 3-tier web ap
 ```
 backend/
   app/
-    api/routes/       # FastAPI route handlers
+    analytics/        # KPIs and sales reports
+    customers/        # Customers
+    products/         # Product catalog
+    orders/           # Orders, order items, payments
+    imports/          # CSV import, cleaning, dataset adapters
+    ml/               # Forecasting and segmentation
+    health/           # Health check
     core/             # Config, logging, exceptions
     db/               # Database engine, session, init, seed
-    models/           # SQLAlchemy declarative models
-    schemas/          # Pydantic request/response models
-    services/         # Business logic services
-      ml/             # Machine learning modules
-    utils/            # Helper utilities (dates, money, pagination)
+    shared/           # Dependencies, common schemas, helpers (dates, money, pagination)
     main.py           # Application entry point
+
+    Each feature keeps its own routes.py, service.py, schemas.py and models.
+
   alembic/            # Database migrations
   tests/              # pytest suite
   sample_data/        # Seed CSV
@@ -58,14 +63,17 @@ backend/
 
 frontend/
   src/
-    api/              # Axios client
-    components/       # Reusable React components
-    pages/            # Route-level page components
-    types/            # TypeScript interfaces
-    utils/            # Formatters, constants
-    App.tsx           # Router and layout
+    app/              # Router, layout, Tailwind directives
+    dashboard/        # One folder per screen
+    sales/
+    orders/
+    customers/
+    products/
+    segmentation/
+    forecasting/
+    imports/
+    shared/           # Axios client, types, formatters, reusable components
     main.tsx          # Entry point
-    styles.css        # Tailwind directives
 ```
 
 ---
